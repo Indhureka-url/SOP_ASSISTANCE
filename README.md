@@ -427,8 +427,3 @@ npm run typecheck
 | Local model fails with "out of memory" / exits while loading | Close other programs, or use a smaller quantization (e.g. `Q4_K_S`) or lower `LOCAL_LLM_CONTEXT_SIZE` |
 | `http://127.0.0.1:5173` doesn't load | Use `http://localhost:5173` (the dev server listens on `localhost`) |
 
----
-
-## 📄 License
-
-[MIT](LICENSE)
