@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Secrets & Environment Variables
+.env
+*.pem
+
+# Data & Database Persistence
+data/raw/*
+data/vector_db/*
+!data/raw/.gitkeep
+!data/vector_db/.gitkeep
+
+# IDEs & OS Files
+.vscode/
+.idea/
+.DS_Store
+
+# Testing & Coverage
+.pytest_cache/
+coverage/
+.coverage
+
+# Runtime data written by the app
+data/agent_instructions.json
+data/model_selection.json
+data/upload_limit.json
+data/confidential_documents.json
+data/logs/
+data/models/
+
+# Sample company documents for local testing (third-party, not committed)
+sample_docs/
+
+# Claude Code (local settings and outputs)
+.claude/
+Claude outputs/
+CLAUDE.md
