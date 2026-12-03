@@ -1,15 +1,4 @@
 # 🤖 SOP AI Assistance — Document Assistant (RAG Application)
-
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python)
-![Framework](https://img.shields.io/badge/LangChain-RAG-green?style=flat-square)
-![Backend](https://img.shields.io/badge/FastAPI-API-009688?style=flat-square&logo=fastapi)
-![Frontend](https://img.shields.io/badge/React-Vite-61DAFB?style=flat-square&logo=react)
-![Database](https://img.shields.io/badge/Vector%20Store-ChromaDB-orange?style=flat-square)
-![LLM](https://img.shields.io/badge/LLM-Groq%20%7C%20llama.cpp-f55036?style=flat-square)
-![Course](https://img.shields.io/badge/Course-IT%204005%20Advanced%20Software%20Engineering-purple?style=flat-square)
-
----
-
 ## 📌 Executive Summary
 
 Organizations manage important procedures, manuals, technical specifications, guidelines, and policies. Employees can be overwhelmed by this documentation, and sensitive company information may not be suitable for public LLMs.
@@ -426,4 +415,5 @@ npm run typecheck
 | API won't start: "Could not read the confidential documents list" | `data/confidential_documents.json` is damaged. Restore it from a backup, or fix the JSON |
 | Local model fails with "out of memory" / exits while loading | Close other programs, or use a smaller quantization (e.g. `Q4_K_S`) or lower `LOCAL_LLM_CONTEXT_SIZE` |
 | `http://127.0.0.1:5173` doesn't load | Use `http://localhost:5173` (the dev server listens on `localhost`) |
+
 
